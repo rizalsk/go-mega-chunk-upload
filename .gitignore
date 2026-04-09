@@ -1,0 +1,25 @@
+# Go build outputs
+/bin/
+/obj/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Vendor folder
+/vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+# Node / frontend
+/node_modules/
+/dist/
+.env
+
+# Upload folders
+/uploads/temp/
+uploads/final/
